@@ -1,14 +1,15 @@
 # 1shan
 
-Open-source contributor interested in coding-agent context and reproducible tooling.
+I build small tools that help maintainers catch documentation errors and reproduce bugs. I’m exploring how coding agents find repository instructions and recover missing context across sessions.
 
-I’m exploring how coding agents pick up repository instructions, carry useful context across sessions, and recover when information is missing.
+## Selected contributions
 
-## Selected work
+### [《协议之外》 · Markdown reading index](https://github.com/JunyeZzzz/text/pull/39)
 
-- **[《协议之外》 · reading-index validation](https://github.com/JunyeZzzz/text/pull/39)** — Added a dependency-free Python check for broken story links, title mismatches, missing entries, and duplicates. Verified against the 11-file collection and five failure cases. [CI implementation](https://github.com/JunyeZzzz/text/pull/40) · [Passing run](https://github.com/JunyeZzzz/text/actions/runs/49858290947).
-- **[AI Shadowing](https://github.com/1shanLi/ai-shadowing)** — A browser-based English shadowing prototype with synchronized YouTube transcripts and pronunciation practice.
+I wrote a dependency-free Python checker for an 11-story collection and [added it to CI](https://github.com/JunyeZzzz/text/pull/40). It checks links, titles, missing stories and duplicate entries.
 
-## Current focus
+A link can exist in the source and still be invisible to readers. I fixed two cases where the checker counted links inside [fenced examples](https://github.com/JunyeZzzz/text/pull/41) or [HTML comments](https://github.com/JunyeZzzz/text/pull/42). [See the passing run](https://github.com/JunyeZzzz/text/actions/runs/49931503802).
 
-Small experiments for agent instructions and context handoff, with examples other developers can reproduce.
+### [AI Shadowing · transcript compatibility](https://github.com/1shanLi/ai-shadowing/pull/1)
+
+The subtitle importer calls `fetch()` and `list()`, but the declared minimum version of `youtube-transcript-api` provided neither method. I checked both release tags and raised the minimum from 0.6.2 to 1.0.0.
