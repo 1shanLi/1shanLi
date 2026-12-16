@@ -1,16 +1,14 @@
-## Hi there 👋
+# 1shan
 
-<!--
-**1shanLi/1shanLi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Open-source contributor interested in coding-agent context and reproducible tooling.
 
-Here are some ideas to get you started:
+I’m exploring how coding agents pick up repository instructions, carry useful context across sessions, and recover when information is missing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+- **[《协议之外》 · reading-index validation](https://github.com/JunyeZzzz/text/pull/39)** — Added a dependency-free Python check for broken story links, title mismatches, missing entries, and duplicates. Verified against the 11-file collection and five failure cases.
+- **[AI Shadowing](https://github.com/1shanLi/ai-shadowing)** — A browser-based English shadowing prototype with synchronized YouTube transcripts and pronunciation practice.
+
+## Current focus
+
+Small experiments for agent instructions and context handoff, with examples other developers can reproduce.
