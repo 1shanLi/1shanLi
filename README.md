@@ -6,4 +6,3 @@ AI developer exploring AI agents, LLM apps and creative coding.
 - 🔭 Building things with AI agents and large language models
 - 🌱 Learning agent infrastructure and open source
 - 🤝 Open to collaborating on AI and developer tools
-
